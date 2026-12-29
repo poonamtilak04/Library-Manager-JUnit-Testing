@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit Testing with JUnit - EdVyro project pack</title>
+<style>
+:root{--ink:#20152b;--copy:#4f5869;--accent:#6d28d9;--soft:#f4effc;--line:#e4dcef}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(860px,calc(100% - 28px));margin:28px auto 56px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+header svg{width:46px;height:46px;flex:none}
+header span{font-weight:800;color:#4c1d95;letter-spacing:.01em}
+article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.08;margin:8px 0 12px;text-wrap:balance}
+h2{font-size:1.2rem;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li,td{color:var(--copy)}
+strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips span{padding:6px 11px;border-radius:999px;background:var(--soft);color:#4c1d95;font-weight:700;font-size:.85rem}
+.brief{background:var(--soft);border-radius:16px;padding:4px 20px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;word-break:break-word}
+code{font:600 .86rem ui-monospace,Consolas,monospace;color:#3b0764}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.checklist li::marker{content:"\2610  ";color:var(--accent)}
+.submit{border:2px solid var(--accent);border-radius:16px;padding:6px 20px}
+footer{margin-top:22px;font-size:.85rem;color:#6b7280}
+footer a,article a{color:var(--accent)}
+@media print{body{background:#fff}main{width:100%;margin:0}article{border:0;padding:0}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="#1364d8"><path fill-rule="evenodd" d="M6.977 1.327a.75.75 0 0 1 .175 1.046l-.386.541c.626.474.765 1.364.306 2.007l-.41.576a.75.75 0 0 1-1.222-.871l.386-.542a1.457 1.457 0 0 1-.306-2.007l.411-.575a.75.75 0 0 1 1.046-.175m4 0a.75.75 0 0 1 .175 1.046l-.386.541c.626.474.765 1.364.306 2.007l-.41.576a.75.75 0 1 1-1.222-.871l.386-.542a1.457 1.457 0 0 1-.306-2.007l.411-.575a.75.75 0 0 1 1.046-.175m4 0a.75.75 0 0 1 .175 1.046l-.386.541c.626.474.765 1.364.306 2.007l-.41.576a.75.75 0 1 1-1.222-.871l.386-.542a1.457 1.457 0 0 1-.306-2.007l.411-.575a.75.75 0 0 1 1.046-.175" clip-rule="evenodd" opacity=".5"/><path d="M9.613 22h.774c2.66 0 3.991 0 4.856-.81c.67-.626.874-1.564 1.015-3.19H3.742c.14 1.626.344 2.564 1.014 3.19c.865.81 2.196.81 4.856.81" opacity=".5"/><path fill-rule="evenodd" d="M3.284 11.266c-.133-2-.2-2.999.393-3.632C4.27 7 5.272 7 7.276 7h5.449c2.003 0 3.005 0 3.598.634c.162.173.275.374.35.616H17a4.75 4.75 0 1 1 0 9.5h-.722l-.02.25H3.742a86 86 0 0 1-.116-1.6zm13.1 4.984H17a3.25 3.25 0 0 0 0-6.5h-.2c-.012.43-.045.93-.084 1.516z" clip-rule="evenodd"/></g></svg>
+<span>EdVyro project pack</span></header>
+<article>
+<div class="eyebrow">Java Development &middot; Task 3</div>
+<h1>Unit Testing with JUnit</h1>
+<p>Write automated tests for your library manager with JUnit 5 and fix the bugs they find.</p>
+<div class="chips"><span>Beginner-friendly</span><span>3–4 hours</span><span>20 files</span><span>Pack 2026.12</span></div>
+<h2>The brief</h2>
+<div class="brief"><p>A teammate finished the library manager in a hurry and says it "works". Before the library starts using it, you have to prove it, the way Java teams do: with automated tests.</p><p>Set the project up with Maven or Gradle and JUnit 5, write at least ten tests for borrowing, returning, searching and loading files (including empty and invalid input), fix the bugs your tests find, and show the passing report.</p></div>
+<h2>What is in this pack</h2>
+<table><tr><td><code>src/main/java/edvyro/library/Book.java</code></td><td>Book (same as Task 2).</td></tr><tr><td><code>src/main/java/edvyro/library/Status.java</code></td><td>Status (same as Task 2).</td></tr><tr><td><code>src/main/java/edvyro/library/LoadResult.java</code></td><td>LoadResult (same as Task 2).</td></tr><tr><td><code>src/main/java/edvyro/library/LibraryException.java</code></td><td>LibraryException (same as Task 2).</td></tr><tr><td><code>src/main/java/edvyro/library/Library.java</code></td><td>The library rules, written in a hurry: it has bugs for your tests to find.</td></tr><tr><td><code>src/main/java/edvyro/library/CsvStore.java</code></td><td>CSV loading and saving, also with bugs.</td></tr><tr><td><code>src/test/java/edvyro/library/LibraryTest.java</code></td><td>Three passing example tests plus a list of thirteen test ideas.</td></tr><tr><td><code>src/test/resources/library-records-sample.csv</code></td><td>Fixture: the 6-book sample.</td></tr><tr><td><code>src/test/resources/empty.csv</code></td><td>Fixture: an empty file (0 bytes).</td></tr><tr><td><code>src/test/resources/header-only.csv</code></td><td>Fixture: only the header row.</td></tr><tr><td><code>src/test/resources/bad-date.csv</code></td><td>Fixture: one row with an impossible date (line 3).</td></tr><tr><td><code>src/test/resources/duplicate-id.csv</code></td><td>Fixture: B001 appears twice (lines 2 and 4).</td></tr><tr><td><code>src/test/resources/wrong-columns.csv</code></td><td>Fixture: a row with only three columns.</td></tr><tr><td><code>pom.xml</code></td><td>Maven build with JUnit 5 (Java 17).</td></tr><tr><td><code>build.gradle</code></td><td>Gradle build with JUnit 5 (use this or Maven).</td></tr><tr><td><code>settings.gradle</code></td><td>Gradle project name.</td></tr><tr><td><code>ci/tests.yml</code></td><td>Optional extension: GitHub Actions workflow that runs the tests on every push.</td></tr><tr><td><code>junit_notes.md</code></td><td>JUnit 5 in one page: running, test shape, assertions, @TempDir, parameterised tests, coverage.</td></tr><tr><td><code>test_plan.xlsx</code></td><td>Workbook: 16 planned tests to complete, plus a bug log.</td></tr><tr><td><code>README_template.md</code></td><td>README with the test report and bug table the deliverable asks for.</td></tr></table>
+<h2>Start here: your first hour</h2>
+<ol><li>Open the folder in IntelliJ (it reads pom.xml) or run <code>mvn test</code>: 3 example tests pass.</li><li>Read <code>junit_notes.md</code>.</li><li>Fill the Expected column in <code>test_plan.xlsx</code>, then write the tests one by one.</li><li>When a test fails, decide: test or code? Log real bugs and fix them.</li><li>Finish with every test passing; paste the report into the README.</li></ol>
+<h2>Passing checklist</h2>
+<p>The reviewer checks each of these. Tick them off before you submit.</p>
+<ul class="checklist"><li>Set up the project with Maven or Gradle and add JUnit 5.</li><li>Write at least ten tests for borrow, return, search and file loading, including empty and invalid input.</li><li>Run the tests, fix any bugs they find and show the passing test report in the README.</li><li>Put your work and a short explanation in one public or view-only link.</li></ul>
+<h2>What strong work looks like</h2>
+<ul><li>Ten or more focused tests with clear names.</li><li>Fixed dates, @TempDir for files, assertThrows for rules.</li><li>Every planted bug found, logged and fixed.</li><li>Tests still pass after the fixes, and fail if you put a bug back.</li><li>Readable report in the README.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Tests that only call methods and assert nothing.</li><li>Changing a test to match buggy code.</li><li>Tests that depend on each other or on today's date.</li><li>assertEquals(actual, expected) the wrong way round.</li><li>One giant test for everything.</li></ul>
+<h2>Free tools that work for this task</h2><p>JDK 17+, Maven or Gradle, IntelliJ IDEA Community, JaCoCo (optional), GitHub Actions (optional).</p>
+<h2>What to submit</h2>
+<div class="submit"><p><strong>Deliverable:</strong> GitHub repository with the tests and a screenshot or copy of the test report in the README.</p><p>Submit one public or view-only link. Put supporting files in the same repository, folder, or project page so one link is enough.</p>
+<p>Videos go on Google Drive shared as &ldquo;Anyone with the link&rdquo;. YouTube links are not accepted.</p></div>
+<footer><p>Every person, company, product and number in this pack is fictional and made by EdVyro for practice.
+You may use these files in your submission and your portfolio. Online guide for this task:
+<a href="https://edvyro.in/datasets/task-kits/java-development-task-3.html">https://edvyro.in/datasets/task-kits/java-development-task-3.html</a></p><p>Track icon: Solar Icons by 480 Design, CC BY 4.0.</p></footer>
+</article></main></body></html>
